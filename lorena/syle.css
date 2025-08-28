@@ -1,0 +1,16 @@
+    body{
+    background-color: black;
+    color: aliceblue;
+    font-family: font-family: "Arimo", sans-serif;
+    display: flex ;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    margin: 0;  
+}
+
+button {
+     background-color: blueviolet;
+     color: beige;
+    font-family: font-family: "Arimo", sans-serif;
+}
